@@ -1,0 +1,1 @@
+[![ASX GYM](http://img.youtube.com/vi/qwVTMiRxjMo/0.jpg)](https://www.youtube.com/watch?v=qwVTMiRxjMo "ASX GYM")

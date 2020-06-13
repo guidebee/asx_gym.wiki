@@ -70,15 +70,12 @@ start_date set the simulation start date, if not set use the minimum date in the
 
 Every transaction like sell and buy stock incurs brokerage fees. Default settings 
 
-
-* 0.00 (Up to and including ,000)
-
-* 9.95 (Over ,000 up to 0,000 (inclusive))
-
-* 9.95 (Over 0,000 up to 5,000 (inclusive))
-
-* 0.12% (Over 5,000)
-
+```
+$10.00 (Up to and including $1,000)
+$19.95 (Over $1,000 up to $10,000 (inclusive))
+$29.95 (Over $10,000 up to $25,000 (inclusive))
+0.12% (Over $25,000)
+```
 you can set transaction_fee_list to [] to get rid of the brokerage fees.
 
 

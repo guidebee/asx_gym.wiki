@@ -78,6 +78,11 @@ $29.95 (Over $10,000 up to $25,000 (inclusive))
 ```
 you can set transaction_fee_list to [] to get rid of the brokerage fees.
 
+# Control the behavior when Asx Gym Env reset
+To avoid the simulate the same data when Gym reset to avoid Agent remember daily stock prices and cheat the system. when env reset, it randomly shifts the start date a bit and may choose different companies when reset
+
+keep_same_company_when_reset default to True, it uses the same companies list when env reset.
+keep_same_start_date_when_reset default set to False, it shifts start date (controls by random_start_days) a bit.
 
 
 

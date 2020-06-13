@@ -23,3 +23,13 @@ self.expected_fund_decrease_ratio = kwargs.get('expected_fund_decrease_ratio',
 transaction_fee_list = kwargs.get('transaction_fee_list', [])
 
 ```
+You can pass these configurations when creating the Env.
+
+```python
+start_date = date(2019, 5, 1)
+simulate_company_list = [2, 3, 4, 5, 6, 44, 300, 67, 100, 200]
+# simulate_company_list = [3]
+env = gym.make("AsxGym-v0", start_date=start_date,
+                simulate_company_list=simulate_company_list)
+
+``` 

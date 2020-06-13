@@ -53,3 +53,35 @@ DEFAULT_BROKERAGE_FEE = [
 ]
 ```
 
+# Initial Fund
+
+initial_fund set the initial fund, default is $100,000
+
+# Done conditions 
+
+expected_fund_increase_ratio increase default as 2.0 (200% increase of initial fund)
+expected_fund_decrease_ratio descrease default as 0.2 (20% remain of initial fund)
+
+# Start Date
+
+start_date set the simulation start date, if not set use the minimum date in the database.date(2010, 10, 10)
+
+# Brokerage fee
+
+Every transaction like sell and buy stock incurs brokerage fees. Default settings 
+
+
+* 0.00 (Up to and including ,000)
+
+* 9.95 (Over ,000 up to 0,000 (inclusive))
+
+* 9.95 (Over 0,000 up to 5,000 (inclusive))
+
+* 0.12% (Over 5,000)
+
+you can set transaction_fee_list to [] to get rid of the brokerage fees.
+
+
+
+
+

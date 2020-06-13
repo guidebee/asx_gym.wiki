@@ -33,3 +33,23 @@ env = gym.make("AsxGym-v0", start_date=start_date,
                 simulate_company_list=simulate_company_list)
 
 ``` 
+
+Default values for these settings:
+
+```python
+MINIMUM_SIMULATION_DAYS = 50
+RANDOM_START_DAYS_PERIOD = 100
+DEFAULT_INITIAL_FUND = 100000
+RENDER_DEFAULT_DISPLAY_DAYS = 20
+DEFAULT_EXPECTED_FUND_INCREASE_RATIO = 2.0
+DEFAULT_EXPECTED_FUND_DECREASE_RATIO = 0.2
+
+
+DEFAULT_BROKERAGE_FEE = [
+    (1000, 10, False),  # amount, fee, is_percentage
+    (10000, 19.95, False),
+    (25000, 29.95, False),
+    (MAX_PRICE_VALUE, 0.12, True)
+]
+```
+

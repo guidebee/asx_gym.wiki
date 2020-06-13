@@ -6,7 +6,7 @@ If we ever want to do better than take random actions at each step, it’d proba
 The environment’s step function returns exactly what we need. In fact, step returns four values. These are:
 
 * observation (object): an environment-specific object representing your observation of the environment. For example, pixel data from a camera, joint angles and joint velocities of a robot, or the board state in a board game.
-* reward (float): amount of reward achieved by the previous action. The scale varies between environments, but the goal is always to increase your total reward.
+* reward (float): the amount of reward achieved by the previous action. The scale varies between environments, but the goal is always to increase your total reward.
 * done (boolean): whether it’s time to reset the environment again. Most (but not all) tasks are divided up into well-defined episodes, and done being True indicates the episode has terminated. (For example, perhaps the pole tipped too far, or you lost your last life.)
 * info (dict): diagnostic information useful for debugging. It can sometimes be useful for learning (for example, it might contain the raw probabilities behind the environment’s last state change). However, official evaluations of your agent are not allowed to use this for learning.
 
@@ -94,6 +94,7 @@ what you can see is the daily Stock index, your bank account details, your curre
 
 like action, ASX Gym also provides some helper models to help you process observations
 
+company_id is the id of company ,you can refer to the [Company List](https://github.com/guidebee/asx_gym/wiki/ASX-List-Companies) 
 ```python
 class StockIndex:
     def __init__(self, index_date, open_index, close_index, high_index, low_index):

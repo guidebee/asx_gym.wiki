@@ -213,5 +213,100 @@ class AsxObservation:
 
 ```
 
+sample observation
+
+```json
+{
+   "day":1,
+   "seconds":36000,
+   "total_value":100000.0,
+   "available_fund":96690.03,
+   "bank_balance":0.0,
+   "index":{
+      "open":6746.2,
+      "close":6735.8,
+      "high":6759.6,
+      "low":6735.8
+   },
+   "prices":{
+      2:{
+         "ask_price":80.91,
+         "bid_price":80.91,
+         "price":80.91
+      },
+      3:{
+         "ask_price":40.75,
+         "bid_price":40.75,
+         "price":40.75
+      },
+      4:{
+         "ask_price":27.82,
+         "bid_price":27.82,
+         "price":27.82
+      },
+      5:{
+         "ask_price":27.0,
+         "bid_price":27.0,
+         "price":27.0
+      },
+      6:{
+         "ask_price":27.17,
+         "bid_price":27.17,
+         "price":27.17
+      },
+      44:{
+         "ask_price":3.11,
+         "bid_price":3.11,
+         "price":3.11
+      },
+      67:{
+         "ask_price":21.84,
+         "bid_price":21.84,
+         "price":21.84
+      },
+      100:{
+         "ask_price":61.74,
+         "bid_price":61.74,
+         "price":61.74
+      },
+      200:{
+         "ask_price":5.63,
+         "bid_price":5.63,
+         "price":5.63
+      },
+      300:{
+         "ask_price":1.75,
+         "bid_price":1.75,
+         "price":1.75
+      }
+   },
+   "portfolios":{
+      200:{
+         "volume":54.0,
+         "buy_price":5.63,
+         "sell_price":0.0,
+         "price":5.63
+      },
+      300:{
+         "volume":82.0,
+         "buy_price":1.75,
+         "sell_price":0.0,
+         "price":1.75
+      },
+      2:{
+         "volume":23.0,
+         "buy_price":80.91,
+         "sell_price":0.0,
+         "price":80.91
+      },
+      4:{
+         "volume":36.0,
+         "buy_price":27.82,
+         "sell_price":0.0,
+         "price":27.82
+      }
+   }
+}
+```
 
 

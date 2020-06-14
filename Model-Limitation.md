@@ -1,0 +1,1 @@
+Currently, volume data is not used as part of the simulation, which means any volumes are allowed and the transaction will be fulfilled if you have enough funds. this may not be the case in the real world.
